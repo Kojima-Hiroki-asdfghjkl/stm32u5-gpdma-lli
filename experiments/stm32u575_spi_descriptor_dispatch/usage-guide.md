@@ -3,10 +3,10 @@
 [English](#english) | [日本語](#日本語)
 
 This guide explains how to build and use ROOTs with the current v2.0.0-beta.4 API.
-Public release snapshot for v2.0.0-beta.4 is recorded in `README_v2.0.0-beta.4.md`.
+Public release snapshot for v2.0.0-beta.4 is recorded in [README.md](README.md).
 
 このガイドは、現行の v2.0.0-beta.4 API を使って ROOT を構築・実行する方法を説明します。
-v2.0.0-beta.4 時点の公開リリーススナップショットは `README_v2.0.0-beta.4.md` を参照してください。
+v2.0.0-beta.4 時点の公開リリーススナップショットは [README.md](README.md) を参照してください。
 
 ---
 

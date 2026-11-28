@@ -6,9 +6,9 @@
 >
 > This README is the canonical source for public information about the current
 > v2.0.0-beta.4 release state, supported behavior, validation results, known
-> limitations, and remaining release work. The usage guides explain how to use
-> the API, the design-decision document preserves detailed rationale, and the
-> development-status document is frozen as the beta.2 development snapshot.
+> limitations, and remaining release work. The usage guide (`usage-guide.md`)
+> explains how to use the API, and the development-status document is frozen as
+> the beta.2 development snapshot.
 >
 > beta.4 generalizes the descriptor dispatcher (3-argument
 > `descriptor_dispatch_layout`, Mode A fixed-slot & Mode B variable-size
@@ -299,9 +299,8 @@ The alpha.1 reference captures (`capture/v2_0_0_alpha_capture.*`) are also retai
 
 ## Related documentation
 
-- `gpdma_lli_v2_group_list_guide.md`: API usage guide synchronized for v2.0.0-beta.4.
-- `gpdma_lli_v2_design_decisions.md`: detailed design rationale and release boundary records.
-- `gpdma_lli_v2_development_status.md`: frozen beta.2 development snapshot.
+- [usage-guide.md](usage-guide.md): API usage guide synchronized for v2.0.0-beta.4.
+- [gpdma_lli_v2_development_status.md](gpdma_lli_v2_development_status.md): frozen beta.2 development snapshot.
 
 ---
 
@@ -310,8 +309,8 @@ The alpha.1 reference captures (`capture/v2_0_0_alpha_capture.*`) are also retai
 ## 概要
 
 このREADMEは、`v2.0.0-beta.4` の公開状態、対応動作、検証結果、既知の制限、
-およびRCまでの残作業に関する公開情報の正本です。APIの使用方法は使用ガイド、
-詳細な設計根拠は設計判断文書を参照してください（`gpdma_lli_v2_development_status.md`
+およびRCまでの残作業に関する公開情報の正本です。APIの使用方法は使用ガイド
+（`usage-guide.md`）を参照してください（`gpdma_lli_v2_development_status.md`
 はbeta.2時点で凍結したスナップショットです）。
 
 beta.4では、**Descriptor APIの汎用化**（3引数版 `descriptor_dispatch_layout`、
@@ -423,6 +422,5 @@ descriptor-dispatchループを繰り返します。
 
 ## 関連文書
 
-- [gpdma_lli_v2_group_list_guide.md](gpdma_lli_v2_group_list_guide.md): `v2.0.0-beta.4` 仕様へ同期済みのAPI使用ガイド
-- [gpdma_lli_v2_design_decisions.md](gpdma_lli_v2_design_decisions.md): 設計根拠とリリース境界の記録
+- [usage-guide.md](usage-guide.md): `v2.0.0-beta.4` 仕様へ同期済みのAPI使用ガイド
 - [gpdma_lli_v2_development_status.md](gpdma_lli_v2_development_status.md): `beta.2` 時点の凍結スナップショット
