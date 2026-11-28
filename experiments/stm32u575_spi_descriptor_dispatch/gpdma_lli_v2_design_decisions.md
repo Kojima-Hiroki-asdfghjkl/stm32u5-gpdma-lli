@@ -1246,3 +1246,14 @@ v2.0.0の中核機能と主要な検証は成立している。
 ```
 
 beta.2までは、実装済み事項と検証結果の文書同期、および収録範囲の確認を行う。RCまでは、公開APIの凍結、失敗時診断と負のコンパイル試験の最終確認、probeとRWX警告の扱いの決定、およびAPI凍結後の最終回帰を行う。
+
+---
+
+## beta.4 時点の仕様拡張注記
+
+上記の記述は `v2.0.0-beta.2` 時点の設計判断（当時は `DESC_12BSD_t` 限定・`__builtin_trap()` 併用）を保存したものである。その後、`v2.0.0-beta.4` において公開スコープと実装は以下のとおり拡張・確定された（最新の公開正本は `README_v2.0.0-beta.4.md` を参照）。
+
+- **Descriptor API の汎用化**: 3引数版 `descriptor_dispatch_layout` へ一本化し、4種1D Selector（`LLI_12BSD_t` / `1BSD` / `2BSD` / `BSD`、ハードウェアトリガ起動 `SWREQ=0` 含む）および全127種 `DESC_*`（`DESC__t` 除く）・全128種 `LLI_*`（`CLLR` 動的分岐含む）Executor に対応。固定スロット配列の **Mode A** と可変サイズパックチェーンの **Mode B**（`descriptor_step_chain`）、および `make_dispatch_pair()` を導入した。
+- **静的リロケーション共用体**: 全 `LLI_*` / `DESC_*` の `CSAR` / `CDAR` に無名 `union`（`CSAR_pointer` / `CDAR_pointer`）を追加し、`constinit` / `constexpr` 初期化を可能にした。
+- **`consteval` 統一と `__builtin_trap()` 廃止**: トポロジー構築・確定 API をすべて `consteval` へ統一し、実行時 `__builtin_trap()` を廃止した。
+- **静的検査 API 群とモジュール分割**: `validate_chain()` / `validate_dispatcher()` をはじめとする静的検査群を整備し、`namespace gpdma`（内部 `gpdma::detail`）整理および `Inc/gpdma_lli.hpp` ＋ `Inc/gpdma/`（`detail/` 含む全18ヘッダ）への分割を完了した。

@@ -1,3 +1,5 @@
+#pragma once
+
 #include <cstdint>
 
 struct SPI_REGISTER_t {
